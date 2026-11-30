@@ -45,7 +45,7 @@
 
         Right_Click {
             bindings = <&mkp MB2>;
-            key-positions = <9 8>;
+            key-positions = <9 10>;
         };
     };
 
