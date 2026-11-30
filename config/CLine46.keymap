@@ -30,12 +30,12 @@
 
         tab {
             bindings = <&kp TAB>;
-            key-positions = <1 10>;
+            key-positions = <16 19>;
         };
 
         shift_tab {
             bindings = <&kp LS(TAB)>;
-            key-positions = <1 11>;
+            key-positions = <1 10>;
         };
 
         Screenshot {
