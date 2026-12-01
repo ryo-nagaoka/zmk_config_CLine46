@@ -40,7 +40,7 @@
 
         Screenshot {
             bindings = <&kp LG(LS(S))>;
-            key-positions = <27 28>;
+            key-positions = <15 16>;
         };
 
         Right_Click {
