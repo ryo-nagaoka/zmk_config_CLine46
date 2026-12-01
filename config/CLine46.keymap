@@ -38,11 +38,6 @@
             key-positions = <1 10>;
         };
 
-        Right_Click {
-            bindings = <&mkp MB2>;
-            key-positions = <10 9>;
-        };
-
         Copy {
             bindings = <&kp LC(C)>;
             key-positions = <21 22>;
