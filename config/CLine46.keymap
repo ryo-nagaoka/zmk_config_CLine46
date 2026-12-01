@@ -40,12 +40,12 @@
 
         Copy {
             bindings = <&kp LC(C)>;
-            key-positions = <21 22>;
+            key-positions = <1 39>;
         };
 
         Paste {
             bindings = <&kp LC(V)>;
-            key-positions = <33 34>;
+            key-positions = <40 1>;
         };
     };
 
