@@ -44,7 +44,7 @@
         };
 
         Paste {
-            bindings = <&none>;
+            bindings = <&kp LC(V)>;
             key-positions = <33 34>;
         };
     };
