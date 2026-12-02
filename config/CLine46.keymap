@@ -47,6 +47,11 @@
             bindings = <&kp LC(V)>;
             key-positions = <1 38>;
         };
+
+        Right_Click {
+            bindings = <&mkp MB2>;
+            key-positions = <12 27>;
+        };
     };
 
     macros {
