@@ -155,7 +155,7 @@
 
         ARROW {
             bindings = <
-&trans  &trans  &trans  &mkp MB4   &mkp MB5   &trans                       &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &kp LS(LG(S))  &kp LC(V)
+&trans  &trans  &trans  &mkp MB4   &mkp MB5   &trans                       &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &kp LS(LG(S))  &kp V
 &trans  &trans  &trans  &trans     &trans     &trans                       &trans          &trans        &trans        &trans        &trans         &trans
 &trans  &trans  &trans  &trans     &trans     &trans                       &bt BT_CLR_ALL  &trans        &trans        &trans        &trans         &trans
         &trans  &trans  &kp LC(V)  &kp LC(C)  &trans  &kp LC(A)    &trans  &trans                                      &trans        &trans
