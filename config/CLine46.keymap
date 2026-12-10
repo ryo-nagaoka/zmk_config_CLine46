@@ -57,6 +57,11 @@
             bindings = <&mo 5>;
             key-positions = <22 23>;
         };
+
+        TaskView {
+            bindings = <&kp LG(TAB)>;
+            key-positions = <7 8>;
+        };
     };
 
     macros {
