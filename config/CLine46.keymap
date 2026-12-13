@@ -60,7 +60,7 @@
 
         TaskView {
             bindings = <&kp LG(TAB)>;
-            key-positions = <7 8>;
+            key-positions = <1 19>;
         };
     };
 
